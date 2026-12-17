@@ -1,0 +1,9 @@
+# Social links displayed on the about page (see jekyll-socials for the full list of keys)
+cv_pdf: /assets/pdf/cv_bao_lugherini.pdf
+github_username: baolgr
+linkedin_username: baolgr
+youtube_id: BaoLgr
+kitten:
+  logo: fa-solid fa-cat
+  title: Kitten
+  url: https://www.youtube.com/watch?v=dQw4w9WgXcQ

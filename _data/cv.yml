@@ -1,0 +1,65 @@
+cv:
+  name: Bao Lugherini
+  label: M.Sc. student in AI · Research Intern at Mila
+  location: Montréal, Canada
+  image: ""
+  summary: Research on the mathematical and computational foundations of deep learning, particularly optimization, information geometry and training dynamics. Available full-time for a research internship, April–August 2027.
+
+  social_networks:
+    - network: GitHub
+      username: baolgr
+    - network: LinkedIn
+      username: baolgr
+
+  sections:
+    Education:
+      - institution: CentraleSupélec — Université Paris-Saclay
+        location: Gif-sur-Yvette, France
+        url: https://www.centralesupelec.fr/en
+        area: Engineering, AI & Data Science
+        studyType: M.Sc.
+        start_date: 2024-09
+        end_date: 2028-06
+        score: "GPA 3.8/4.0"
+        highlights:
+          - Research gap year 2026–27; returning for the final year in September 2027.
+
+      - institution: Lycée Stanislas
+        location: Paris, France
+        area: Mathematics and Physics
+        studyType: Classes préparatoires (MPSI–MP*)
+        start_date: 2022-09
+        end_date: 2024-06
+        highlights:
+          - Top 5% of approximately 15,000 candidates in the French engineering school entrance examinations.
+
+    Experience:
+      - company: Mila — Quebec AI Institute & Concordia University
+        position: Research Intern (host Prof. Mahdi S. Hosseini)
+        location: Montréal, Canada
+        start_date: 2026-09
+        end_date: present
+        highlights:
+          - Derived an exact four-term decomposition of layer-wise Fisher information blocks; cross-position terms have median signed Frobenius shares of 62–94%, compared with 4–14% for K-FAC-expand, across weight-sharing vision architectures (CIFAR-10, AdamW).
+          - Large-scale empirical study across 180 training runs (6 vision architectures, 5 optimizers, 2 datasets, 3 seeds) and two language models, showing that the dominant Fisher terms need not dominate curvature along the natural-gradient step.
+          - PyTorch pipeline for high-precision curvature estimation and second-order optimization experiments on NVIDIA H100 GPUs (Slurm).
+          - Investigating tensor representations of the Fisher information matrix and efficient GPU implementations.
+
+      - company: CentraleSupélec & CNRS LISN
+        position: Research Project (advisors A. Rimmel and J. Tomasik)
+        location: Gif-sur-Yvette, France
+        start_date: 2025-02
+        end_date: 2026-06
+        highlights:
+          - Reimplemented DeepMind's FunSearch (LLM-guided evolutionary program search) and explored extensions inspired by AlphaEvolve for mathematical discovery.
+          - Co-authored a preprint introducing shifted S-templates and improving the lower bounds for the Schur numbers S(8) and S(13) to 5,362 and 2,038,282.
+
+    Awards:
+      - title: First Prize for Oral Communication
+        date: 2026
+        awarder: Multidisciplinary Junior Congress, ENS Paris-Saclay
+
+    Interests:
+      - name: Science communication
+        icon: fa-brands fa-youtube
+        keywords: '<a href="https://www.youtube.com/@BaoLgr">YouTube science channel</a>: 13,000+ subscribers, 800,000+ views'
