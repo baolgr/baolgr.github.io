@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://baolgr.github.io/sitemap.xml
